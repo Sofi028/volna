@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Исправленные мета-теги (п.1.b): title с гео, description с ценами -->
+<title>Горячий источник «Волна» в Тюмени — бани, бассейн, гостиница 3*</title>
+<meta name="description" content="База отдыха «Волна», Тюмень, ул. Ермака 2А. Настоящий горячий источник +38…+43°C в 10 минутах от центра. Единый билет от 1700 ₽, хаммам, финская сауна, гостиница 3*.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <span class="logo">Волна</span>
+    <nav class="menu">
+      <a href="#services">Услуги</a>
+      <a href="#booking">Бронь</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Первый экран: единственный H1 на странице -->
+  <section class="hero">
+    <div class="container">
+      <h1>Настоящий горячий источник в 10 минутах от центра Тюмени</h1>
+      <p class="hero-sub">Бассейн +38…+43 °C · хаммам · финская сауна · гостиница 3*</p>
+      <a class="btn" href="#booking">Забронировать</a>
+      <img src="img/hero.webp" width="1200" height="600" loading="eager"
+           alt="Открытый термальный бассейн базы отдыха Волна в Тюмени"
+           title="Горячий источник «Волна», Тюмень">
+    </div>
+  </section>
+
+  <!-- Список услуг и цен: H2 на секцию, H3 на карточку -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Услуги и цены</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Единый билет на источник</h3>
+          <img src="img/banya.webp" width="400" height="260" loading="lazy"
+               alt="Хаммам и банный комплекс на базе отдыха Волна"
+               title="Бани «Волна»">
+          <ul>
+            <li>Взрослые: будни 1700 ₽, выходные 1900 ₽, праздники 2900 ₽</li>
+            <li>Дети до 12 лет: 900 / 1100 ₽</li>
+            <li>Детям до 5 лет — бесплатно</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Бани и сауны</h3>
+          <ul>
+            <li>Хаммам — от 1500 ₽ / 2 ч</li>
+            <li>Финская сауна — от 1200 ₽ / 2 ч</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Гостиница 3*</h3>
+          <ul>
+            <li>Стандарт — от 3500 ₽ / сутки</li>
+            <li>Люкс — от 6000 ₽ / сутки</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Форма заявки -->
+  <section id="booking" class="section">
+    <div class="container">
+      <h2>Заявка на бронирование</h2>
+      <form action="submit.php" method="post" class="form" novalidate>
+        <label>Имя<input type="text" name="name" required minlength="2" placeholder="Иван"></label>
+        <label>Телефон<input type="tel" name="phone" required placeholder="+7 (___) ___-__-__"></label>
+        <label>Услуга
+          <select name="service_id" required>
+            <option value="1">Единый билет на источник</option>
+            <option value="3">Хаммам</option>
+            <option value="4">Финская сауна</option>
+            <option value="5">Номер «Стандарт»</option>
+            <option value="6">Номер «Люкс»</option>
+          </select>
+        </label>
+        <label>Дата<input type="date" name="visit_date" required></label>
+        <label>Гостей<input type="number" name="guests" min="1" max="20" value="2"></label>
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" class="section">
+    <div class="container">
+      <h2>Контакты</h2>
+      <p>г. Тюмень, ул. Ермака, 2А<br>
+      Источник: <a href="tel:+73452530731">+7 (3452) 53-07-31</a><br>
+      Гостиница: <a href="tel:+73452666890">+7 (3452) 66-68-90</a><br>
+      Банный комплекс 08:00–23:00 · Источник 08:00–01:00</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">Волна © 2026. База отдыха с горячим источником, Тюмень</div>
+</footer>
+</body>
+</html>
